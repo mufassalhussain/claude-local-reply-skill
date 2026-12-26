@@ -1,0 +1,6 @@
+.env
+state/
+rules.json
+*.log
+n8n_data/
+*.bak

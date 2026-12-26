@@ -1,0 +1,15 @@
+services:
+  bot:
+    image: node:24-alpine
+    working_dir: /bot
+    command: ["node", "bot.mjs", "run"]
+    restart: "no"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - ./engine.mjs:/bot/engine.mjs:ro
+      - ./bot.mjs:/bot/bot.mjs:ro
+      - ./.env:/bot/.env:ro
+      - ./rules.json:/bot/rules.json:ro
+      - ./state:/bot/state

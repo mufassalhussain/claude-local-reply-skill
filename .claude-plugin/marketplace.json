@@ -1,0 +1,16 @@
+{
+  "name": "local-reply-tools",
+  "owner": {
+    "name": "mufassalhussain"
+  },
+  "plugins": [
+    {
+      "name": "local-reply",
+      "source": "./",
+      "description": "Configure, test and run local Instagram and Facebook Page comment replies."
+    }
+  ],
+  "metadata": {
+    "description": "Self-hosted tools for replying to Instagram and Facebook Page comments."
+  }
+}

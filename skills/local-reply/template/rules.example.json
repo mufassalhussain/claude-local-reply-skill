@@ -1,0 +1,38 @@
+{
+  "hourlyLimit": 12,
+  "dailyLimit": 60,
+  "publicReplies": [
+    "Just sent you a DM 😊",
+    "Check your inbox when you get a chance!",
+    "Sent! Check your message requests if you don’t see it.",
+    "I’ve sent you a private message 📩",
+    "Just messaged you. Hope it helps!",
+    "You’ll find my reply in your inbox."
+  ],
+  "rules": [
+    {
+      "platform": "instagram",
+      "post": "18000000000000001",
+      "keywords": [
+        "GUIDE",
+        "CHECKLIST"
+      ],
+      "name": "starter checklist",
+      "link": "https://example.org/guide",
+      "message": "Thanks for asking! Here’s the {name} you requested. {link}",
+      "publicReply": true
+    },
+    {
+      "platform": "facebook",
+      "post": "123456789_987654321",
+      "keywords": [
+        "GUIDE",
+        "CHECKLIST"
+      ],
+      "name": "starter checklist",
+      "link": "https://example.org/guide",
+      "message": "Thanks for asking! Here’s the {name} you requested. {link}",
+      "publicReply": true
+    }
+  ]
+}
