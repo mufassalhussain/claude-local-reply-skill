@@ -1,6 +1,6 @@
-# Claude Local Reply Skill
+# Free ManyChat alternative for Instagram and Facebook Pages
 
-**Turn a keyword comment into a private resource delivery on Instagram and Facebook Pages.** A Claude Code skill walks you through local installation, account connection, keyword rules, previews and launch. Your computer runs the bot.
+Use Claude Code to set up a self-hosted bot for keyword-triggered DMs and public comment replies.
 
 [Install](#install) · [Connect Meta](skills/local-reply/meta.md) · [Configure and run](skills/local-reply/operations.md) · [Skill source](skills/local-reply/SKILL.md)
 
