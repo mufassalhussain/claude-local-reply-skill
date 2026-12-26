@@ -1,4 +1,4 @@
-# Local Reply Agent
+# Claude Local Reply Skill
 
 **Turn a keyword comment into a private resource delivery on Instagram and Facebook Pages.** A Claude Code skill walks you through local installation, account connection, keyword rules, previews and launch. Your computer runs the bot.
 
@@ -19,7 +19,7 @@ Choose your own keywords, links, message templates and public reply variations. 
 Start Claude Code in a private working folder. Paste this request.
 
 ```text
-Install https://github.com/mufassalhussain/local-reply-agent as a Claude Code plugin.
+Install https://github.com/mufassalhussain/claude-local-reply-skill as a Claude Code plugin.
 Start the local-reply setup skill. Create a separate reply-bot folder, run
 the offline tests, then guide me through connecting my accounts one step
 at a time. Keep my token out of chat. Stay in preview until I approve.
@@ -28,7 +28,7 @@ at a time. Keep my token out of chat. Stay in preview until I approve.
 Or enter these commands one at a time in Claude Code.
 
 ```text
-/plugin marketplace add mufassalhussain/local-reply-agent
+/plugin marketplace add mufassalhussain/claude-local-reply-skill
 /plugin install local-reply@local-reply-tools
 /reload-plugins
 /local-reply:local-reply setup
@@ -41,8 +41,8 @@ If the command is missing, start a fresh Claude Code session and check `/plugin`
 With Git and [Node.js 24 LTS](https://nodejs.org/en/download) installed, run these commands in PowerShell, macOS Terminal or a Linux shell. No npm packages are required.
 
 ```sh
-git clone https://github.com/mufassalhussain/local-reply-agent.git
-node local-reply-agent/skills/local-reply/init.mjs reply-bot
+git clone https://github.com/mufassalhussain/claude-local-reply-skill.git
+node claude-local-reply-skill/skills/local-reply/init.mjs reply-bot
 cd reply-bot
 node --test test.mjs
 node bot.mjs check
